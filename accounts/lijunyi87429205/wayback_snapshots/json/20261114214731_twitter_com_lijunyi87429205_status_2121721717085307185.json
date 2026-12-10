@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2121720452355871088",
+    "created_at": "2026-11-14T21:47:31.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T22:47:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121721717085307185"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121721717085307185",
+    "in_reply_to_user_id": "1498354035854053377",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121720452355871088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "每次读起这段诗的时候，它都让我感慨至流泪不止。不知道有多少人对这段诗有这样类似的情感，对于大部分的流亡者，世界的孤儿来说，归属是一种遥不可及的奢望。这种理想国的欢迎与包容，它只存在于这诗中，与现在的美国无关"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2121720452355871088",
+        "created_at": "2026-11-14T21:47:31.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T22:47:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121721717085307185"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121721717085307185",
+        "in_reply_to_user_id": "1498354035854053377",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121720452355871088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "每次读起这段诗的时候，它都让我感慨至流泪不止。不知道有多少人对这段诗有这样类似的情感，对于大部分的流亡者，世界的孤儿来说，归属是一种遥不可及的奢望。这种理想国的欢迎与包容，它只存在于这诗中，与现在的美国无关"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2121720452355871088",
+        "created_at": "2026-11-14T21:42:30.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T22:42:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121720452355871088"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121720452355871088",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "The New Colossus\nNot like the brazen giant of Greek fame,\nWith conquering limbs astride from land to land;\nHere at our sea-washed, sunset gates shall stand\nA mighty woman with a torch, whose flame\nIs the imprisoned lightning, and her name\nMother of Exiles. From her beacon-hand\nGlows world-wide welcome; her mild eyes command\nThe air-bridged harbor that twin cities frame.\"Keep, ancient lands, your storied pomp!\" cries she\nWith silent lips. \"Give me your tired, your poor,\nYour huddled masses yearning to breathe free,\nThe wretched refuse of your teeming shore.\nSend these, the homeless, tempest-tost to me,\nI lift my lamp beside the golden door!\"\n《新巨像》\n艾玛·拉扎露丝\n不似那声名远播的希腊青铜巨像，\n以征服者的双腿，跨立于一片片土地；\n在这里，在海水洗濯的落日之门，\n将矗立一位手执火炬的伟岸女性，\n她的火焰，是被囚禁的闪电；她的名字，\n是流亡者之母。从她执灯的手中，\n闪耀世界一般宽广的欢迎；她温和的目光，\n俯瞰双城环绕、天桥穿越的港湾。\n“古老的土地啊，留着你们世代相传的荣华吧！”\n她以沉默的双唇呼喊：“把你们疲惫的、贫穷的，\n那些拥挤在一起、渴望自由呼吸的人们，\n你们繁盛海岸上被遗弃的可怜之人，\n把那些无家可归、在风暴中颠簸的人们，送到我这里；\n我将在金色的大门旁，为他们举起灯火。”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "The New Colossus\nNot like the brazen giant of Greek fame,\nWith conquering limbs astride from land to land;\nHere at our sea-washed, sunset gates shall stand\nA mighty woman with a torch, whose flame\nIs the imprisoned lightning, and her name\nMother of Exiles. From her beacon-hand"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2121721717085307185",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 373,
+          "like_count": 80188,
+          "listed_count": 7,
+          "media_count": 50,
+          "tweet_count": 2492
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

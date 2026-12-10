@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2129257295066604005",
+    "created_at": "2026-12-05T16:51:13.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T17:51:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129257295066604005"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119034295969091584",
+          "start": 3,
+          "username": "wR6nM9xP2kT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129257295066604005",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129254553455636754",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wR6nM9xP2kT: 转载几条大号的推文记录近期状态吧...\n呜...到底是怎么一回事嘛！莫名其妙被封禁了也不给人家任何通知，太过分了吧(˃ ⌑ ˂ഃ )\n简直是飞来横祸喔...也不知申诉信发出去究竟会不会被受理...&gt;_&lt;。\n呜哇...退钱退钱！我强烈要求x把大号…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129254544010002432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyhufwaQAAzrnd.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129254544026873856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyhuf0bsAAKEmQ.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129254544102350848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyhugGbYAAuXva.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2129257295066604005",
+        "created_at": "2026-12-05T16:51:13.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T17:51:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129257295066604005"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119034295969091584",
+              "start": 3,
+              "username": "wR6nM9xP2kT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129257295066604005",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129254553455636754",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wR6nM9xP2kT: 转载几条大号的推文记录近期状态吧...\n呜...到底是怎么一回事嘛！莫名其妙被封禁了也不给人家任何通知，太过分了吧(˃ ⌑ ˂ഃ )\n简直是飞来横祸喔...也不知申诉信发出去究竟会不会被受理...&gt;_&lt;。\n呜哇...退钱退钱！我强烈要求x把大号…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129254544010002432",
+            "3_2129254544026873856",
+            "3_2129254544102350848"
+          ]
+        },
+        "author_id": "2119034295969091584",
+        "conversation_id": "2129254553455636754",
+        "created_at": "2026-12-05T16:40:19.000Z",
+        "display_text_range": [
+          0,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T17:40:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129254553455636754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1pjuJKMrsm",
+              "end": 190,
+              "expanded_url": "https://x.com/wR6nM9xP2kT/status/2129254553455636754/photo/1",
+              "media_key": "3_2129254544010002432",
+              "start": 167,
+              "url": "https://t.co/1pjuJKMrsm"
+            },
+            {
+              "display_url": "pic.x.com/1pjuJKMrsm",
+              "end": 190,
+              "expanded_url": "https://x.com/wR6nM9xP2kT/status/2129254553455636754/photo/2",
+              "media_key": "3_2129254544026873856",
+              "start": 167,
+              "url": "https://t.co/1pjuJKMrsm"
+            },
+            {
+              "display_url": "pic.x.com/1pjuJKMrsm",
+              "end": 190,
+              "expanded_url": "https://x.com/wR6nM9xP2kT/status/2129254553455636754/photo/3",
+              "media_key": "3_2129254544102350848",
+              "start": 167,
+              "url": "https://t.co/1pjuJKMrsm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129254553455636754",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129254544010002432"
+          },
+          {
+            "media_key": "3_2129254544026873856"
+          },
+          {
+            "media_key": "3_2129254544102350848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "转载几条大号的推文记录近期状态吧...\n呜...到底是怎么一回事嘛！莫名其妙被封禁了也不给人家任何通知，太过分了吧(˃ ⌑ ˂ഃ )\n简直是飞来横祸喔...也不知申诉信发出去究竟会不会被受理...&gt;_&lt;。\n呜哇...退钱退钱！我强烈要求x把大号的蓝勾勾退还给我...我是没有信用卡啦...干脆打到我的apple账户上吧咪 https://t.co/1pjuJKMrsm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2129257295066604005",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 369,
+          "like_count": 81292,
+          "listed_count": 7,
+          "media_count": 54,
+          "tweet_count": 2570
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T11:49:56.000Z",
+        "description": "愛，愛，愛\n大号：@4nVi2ge7Y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "4nVi2ge7Y"
+              }
+            ]
+          }
+        },
+        "id": "2119034295969091584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129256225699406205",
+        "name": "mZ8wL4cX3vN",
+        "pinned_tweet_id": "2120421686348824899",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119034295969091584/1794052834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119037048556539904/RUZg0tLp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104,
+          "following_count": 98,
+          "like_count": 120,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 47
+        },
+        "url": "",
+        "username": "wR6nM9xP2kT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

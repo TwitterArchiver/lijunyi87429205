@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2128465216837132301",
+    "created_at": "2026-12-03T12:23:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T13:23:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128465216837132301"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2128327047143632896",
+          "start": 3,
+          "username": "Oksana_NO3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128465216837132301",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128329298331529619",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oksana_NO3: 各位失散人口和前世互关：\n大家好，我是 Oksana。\n没错，还是那个 “Oksana💊”。虽然账号已经历经磨难、尸骨无存，但本人依然顽强的重新注册。所以速速前来认亲！\n\n新号重新做人，老号的魂还在。\n\n我还是原来那个 Oksana，只不过换了个…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128329287111696384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlYNdNaYAAhh_h.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2128329287103381504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlYNdLbgAAlFb2.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2128329287099101184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlYNdKaMAA50Qv.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2128465216837132301",
+        "created_at": "2026-12-03T12:23:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:23:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128465216837132301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2128327047143632896",
+              "start": 3,
+              "username": "Oksana_NO3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128465216837132301",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128329298331529619",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oksana_NO3: 各位失散人口和前世互关：\n大家好，我是 Oksana。\n没错，还是那个 “Oksana💊”。虽然账号已经历经磨难、尸骨无存，但本人依然顽强的重新注册。所以速速前来认亲！\n\n新号重新做人，老号的魂还在。\n\n我还是原来那个 Oksana，只不过换了个…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128329287111696384",
+            "3_2128329287103381504",
+            "3_2128329287099101184"
+          ]
+        },
+        "author_id": "2128327047143632896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128329298331529619",
+        "created_at": "2026-12-03T03:23:41.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T04:23:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128329298331529619"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FmTVjmq6ES",
+              "end": 165,
+              "expanded_url": "https://x.com/Oksana_NO3/status/2128329298331529619/photo/1",
+              "media_key": "3_2128329287111696384",
+              "start": 142,
+              "url": "https://t.co/FmTVjmq6ES"
+            },
+            {
+              "display_url": "pic.x.com/FmTVjmq6ES",
+              "end": 165,
+              "expanded_url": "https://x.com/Oksana_NO3/status/2128329298331529619/photo/2",
+              "media_key": "3_2128329287103381504",
+              "start": 142,
+              "url": "https://t.co/FmTVjmq6ES"
+            },
+            {
+              "display_url": "pic.x.com/FmTVjmq6ES",
+              "end": 165,
+              "expanded_url": "https://x.com/Oksana_NO3/status/2128329298331529619/photo/3",
+              "media_key": "3_2128329287099101184",
+              "start": 142,
+              "url": "https://t.co/FmTVjmq6ES"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128329298331529619",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128329287111696384"
+          },
+          {
+            "media_key": "3_2128329287103381504"
+          },
+          {
+            "media_key": "3_2128329287099101184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1899,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "各位失散人口和前世互关：\n大家好，我是 Oksana。\n没错，还是那个 “Oksana💊”。虽然账号已经历经磨难、尸骨无存，但本人依然顽强的重新注册。所以速速前来认亲！\n\n新号重新做人，老号的魂还在。\n\n我还是原来那个 Oksana，只不过换了个坟头。\n（以及求转发，谢谢你们了🥺） https://t.co/FmTVjmq6ES"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2128465216837132301",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225,
+          "following_count": 367,
+          "like_count": 81050,
+          "listed_count": 7,
+          "media_count": 53,
+          "tweet_count": 2564
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-03T03:16:08.000Z",
+        "description": "我是Oksana，读作奥克萨娜。\n是的我重生了，依旧启灵物质，依旧进入神秘魔界。\n曾用账号：@Jinggebiezhuaw\n@Oksana222RC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 46,
+                "username": "Jinggebiezhuaw"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Oksana222RC"
+              }
+            ]
+          }
+        },
+        "id": "2128327047143632896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128336042935939453",
+        "name": "Oksana💊3.0",
+        "pinned_tweet_id": "2128329298331529619",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2128327047143632896/1796267870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128327560300052480/_N5tJr97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 16,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "Oksana_NO3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

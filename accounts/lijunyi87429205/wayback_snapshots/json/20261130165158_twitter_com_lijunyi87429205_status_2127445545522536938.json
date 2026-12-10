@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2127428537514852861",
+    "created_at": "2026-11-30T16:51:58.000Z",
+    "display_text_range": [
+      15,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T17:51:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127445545522536938"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1697036587710971904",
+          "start": 0,
+          "username": "Ouroboros_723"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127445545522536938",
+    "in_reply_to_user_id": "1697036587710971904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127428537514852861",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ouroboros_723 幸福…有点像一种期待吧，感觉自己可以做到，或者得到想要的东西或者生活，一起都会变好那种感觉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2127428537514852861",
+        "created_at": "2026-11-30T16:51:58.000Z",
+        "display_text_range": [
+          15,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:51:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127445545522536938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1697036587710971904",
+              "start": 0,
+              "username": "Ouroboros_723"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127445545522536938",
+        "in_reply_to_user_id": "1697036587710971904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127428537514852861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ouroboros_723 幸福…有点像一种期待吧，感觉自己可以做到，或者得到想要的东西或者生活，一起都会变好那种感觉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1697036587710971904",
+        "conversation_id": "2127428537514852861",
+        "created_at": "2026-11-30T15:44:23.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:44:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127428537514852861"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127428537514852861",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 81,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我好幸福 这是幸福吗 我现在好幸福 不是幸福的话又是什么 幸福又是什么"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2127445545522536938",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 369,
+          "like_count": 80903,
+          "listed_count": 7,
+          "media_count": 53,
+          "tweet_count": 2553
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-31T00:00:43.000Z",
+        "description": "追奉为何？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ouroboros_723/…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ouroboros_723/clo",
+                "start": 0,
+                "url": "https://t.co/1QClB9iAw4"
+              }
+            ]
+          }
+        },
+        "id": "1697036587710971904",
+        "is_identity_verified": false,
+        "location": "愚人船",
+        "most_recent_tweet_id": "2127442273046823006",
+        "name": "林情",
+        "pinned_tweet_id": "1726721552123842970",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1697036587710971904/1693442040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007729414914670592/GRRcIgp3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1862,
+          "following_count": 256,
+          "like_count": 5205,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 378
+        },
+        "url": "https://t.co/1QClB9iAw4",
+        "username": "Ouroboros_723",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

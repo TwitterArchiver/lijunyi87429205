@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2124025339819217312",
+    "created_at": "2026-11-21T14:37:44.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T15:37:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124150274692694253"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2102204360327671809",
+          "start": 0,
+          "username": "4nVi2ge7Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124150274692694253",
+    "in_reply_to_user_id": "2102204360327671809",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124025339819217312",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@4nVi2ge7Y 漂亮花花"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1624,
+        "media_key": "3_2124025331606827008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoNyRhbMAAtz2q.jpg",
+        "width": 1284
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2124025339819217312",
+        "created_at": "2026-11-21T14:37:44.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124150274692694253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2102204360327671809",
+              "start": 0,
+              "username": "4nVi2ge7Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124150274692694253",
+        "in_reply_to_user_id": "2102204360327671809",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124025339819217312",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4nVi2ge7Y 漂亮花花"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124025331606827008"
+          ]
+        },
+        "author_id": "2102204360327671809",
+        "conversation_id": "2124025339819217312",
+        "created_at": "2026-11-21T06:21:18.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124025339819217312"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/P1lf9Pykyd",
+              "end": 165,
+              "expanded_url": "https://x.com/4nVi2ge7Y/status/2124025339819217312/photo/1",
+              "media_key": "3_2124025331606827008",
+              "start": 142,
+              "url": "https://t.co/P1lf9Pykyd"
+            },
+            {
+              "display_url": "x.com/4nvi2ge7y/stat…",
+              "end": 189,
+              "expanded_url": "https://twitter.com/4nvi2ge7y/status/2124005635268452747",
+              "start": 166,
+              "url": "https://t.co/zCBxABh1nw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124025339819217312",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124025331606827008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我又要哭了...呜呜\n不能这么情绪化的说，可是好伤心的说！\n这个草稿好丑好乱哦...呜呜，怎么办啊...>_<。\n但是我画这个草稿的时候也很努力了哦！努力去看去观察哩...就算这样结果还是不尽如人意的讲。\n还有喔...好气诶，我最近帖子为什么曝光这么高...不舒服...\n不安不安...我都是习惯没人看我没人屌我才这么尽情发疯的说...好可怕...感觉会挨骂挨批的喔。\n干脆锁推好了...呜，好想吐。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 273,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124005635268452747",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我又要哭了...呜呜\n不能这么情绪化的说，可是好伤心的说！\n这个草稿好丑好乱哦...呜呜，怎么办啊...&gt;_&lt;。\n但是我画这个草稿的时候也很努力了哦！努力去看去观察哩...就算这样结果还是不尽如人意的讲。\n还有喔...好气诶，我最近帖子为什么曝光这么高...不舒服... https://t.co/P1lf9Pykyd https://t.co/zCBxABh1nw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2124150274692694253",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 369,
+          "like_count": 80460,
+          "listed_count": 7,
+          "media_count": 50,
+          "tweet_count": 2513
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T01:14:40.000Z",
+        "description": "愛，愛，愛\n备用账：@wR6nM9xP2kT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 10,
+                "username": "wR6nM9xP2kT"
+              }
+            ]
+          }
+        },
+        "id": "2102204360327671809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124138632324010256",
+        "name": "zT3xL8mP0vC",
+        "pinned_tweet_id": "2102583199788593529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102204360327671809/1790039808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102205066707156992/t_4XPOTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 399,
+          "like_count": 6765,
+          "listed_count": 0,
+          "media_count": 651,
+          "tweet_count": 1988
+        },
+        "url": "",
+        "username": "4nVi2ge7Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2126444514500128995",
+    "created_at": "2026-11-27T22:34:14.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T23:34:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126444514500128995"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2121900927007313920",
+          "start": 3,
+          "username": "ThePaleBaddie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126444514500128995",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 414
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126088394098766204",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ThePaleBaddie: Once you see it, you can't unsee it.\n\nDrew my interpretation of Volition with some expressions since I find it cute #Dis…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2500,
+        "media_key": "3_2126088386607816704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYFiH4TXoAARMXW.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2126444514500128995",
+        "created_at": "2026-11-27T22:34:14.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T23:34:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126444514500128995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2121900927007313920",
+              "start": 3,
+              "username": "ThePaleBaddie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126444514500128995",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 414
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126088394098766204",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ThePaleBaddie: Once you see it, you can't unsee it.\n\nDrew my interpretation of Volition with some expressions since I find it cute #Dis…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126088386607816704"
+          ]
+        },
+        "author_id": "2121900927007313920",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1337196393832669184",
+              "name": "Disco Elysium"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1337196393832669184",
+              "name": "Disco Elysium"
+            }
+          }
+        ],
+        "conversation_id": "2126088394098766204",
+        "created_at": "2026-11-26T22:59:08.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T23:59:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126088394098766204"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 129,
+              "start": 116,
+              "tag": "DiscoElysium"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MpFieAPuhc",
+              "end": 153,
+              "expanded_url": "https://x.com/ThePaleBaddie/status/2126088394098766204/photo/1",
+              "media_key": "3_2126088386607816704",
+              "start": 130,
+              "url": "https://t.co/MpFieAPuhc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126088394098766204",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126088386607816704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 482,
+          "impression_count": 35787,
+          "like_count": 4974,
+          "quote_count": 7,
+          "reply_count": 21,
+          "retweet_count": 414
+        },
+        "reply_settings": "everyone",
+        "text": "Once you see it, you can't unsee it.\n\nDrew my interpretation of Volition with some expressions since I find it cute #DiscoElysium https://t.co/MpFieAPuhc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2126444514500128995",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 370,
+          "like_count": 80716,
+          "listed_count": 7,
+          "media_count": 53,
+          "tweet_count": 2532
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-15T09:56:42.000Z",
+        "description": "I'm losing my mind over Jean Vicquemare\nAverage oldmen yaoi enjoyer\nEng/Esp\nalt. acct: @LunaThicc_uwu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 87,
+                "username": "LunaThicc_uwu"
+              }
+            ]
+          }
+        },
+        "id": "2121900927007313920",
+        "is_identity_verified": false,
+        "location": "🏳️‍🌈🇨🇱",
+        "most_recent_tweet_id": "2126431863174799729",
+        "name": "Jean Vic enthusiast",
+        "pinned_tweet_id": "2126351695244399071",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125367092094312448/2aA8H5gm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 86,
+          "like_count": 1159,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 161
+        },
+        "url": "",
+        "username": "ThePaleBaddie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

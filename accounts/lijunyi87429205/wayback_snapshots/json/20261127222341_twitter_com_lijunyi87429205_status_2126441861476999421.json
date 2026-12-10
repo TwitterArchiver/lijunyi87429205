@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2126241568931856556",
+    "created_at": "2026-11-27T22:23:41.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T23:23:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126441861476999421"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1528798633168347137",
+          "start": 0,
+          "username": "TomoriNao2022"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126441861476999421",
+    "in_reply_to_user_id": "1528798633168347137",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126241568931856556",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TomoriNao2022 所以…仍然是性崇拜吗.."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 684,
+        "media_key": "3_2126241344532484096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHtPM-bkAACVD5.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1259,
+        "media_key": "3_2126241362278600704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHtQPFb0AA0T5O.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1820,
+        "media_key": "3_2126241381752705024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHtRXobEAASTzD.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1416,
+        "media_key": "3_2126241444512092161",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHtVBbbUAEUU0U.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2126241568931856556",
+        "created_at": "2026-11-27T22:23:41.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T23:23:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126441861476999421"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1528798633168347137",
+              "start": 0,
+              "username": "TomoriNao2022"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126441861476999421",
+        "in_reply_to_user_id": "1528798633168347137",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126241568931856556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TomoriNao2022 所以…仍然是性崇拜吗.."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126241344532484096",
+            "3_2126241362278600704",
+            "3_2126241381752705024",
+            "3_2126241444512092161"
+          ]
+        },
+        "author_id": "1528798633168347137",
+        "conversation_id": "2126241568931856556",
+        "created_at": "2026-11-27T09:07:48.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:07:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126241568931856556"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/R4I9f0H7ZY",
+              "end": 39,
+              "expanded_url": "https://x.com/TomoriNao2022/status/2126241568931856556/photo/1",
+              "media_key": "3_2126241344532484096",
+              "start": 16,
+              "url": "https://t.co/R4I9f0H7ZY"
+            },
+            {
+              "display_url": "pic.x.com/R4I9f0H7ZY",
+              "end": 39,
+              "expanded_url": "https://x.com/TomoriNao2022/status/2126241568931856556/photo/2",
+              "media_key": "3_2126241362278600704",
+              "start": 16,
+              "url": "https://t.co/R4I9f0H7ZY"
+            },
+            {
+              "display_url": "pic.x.com/R4I9f0H7ZY",
+              "end": 39,
+              "expanded_url": "https://x.com/TomoriNao2022/status/2126241568931856556/photo/3",
+              "media_key": "3_2126241381752705024",
+              "start": 16,
+              "url": "https://t.co/R4I9f0H7ZY"
+            },
+            {
+              "display_url": "pic.x.com/R4I9f0H7ZY",
+              "end": 39,
+              "expanded_url": "https://x.com/TomoriNao2022/status/2126241568931856556/photo/4",
+              "media_key": "3_2126241444512092161",
+              "start": 16,
+              "url": "https://t.co/R4I9f0H7ZY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126241568931856556",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126241344532484096"
+          },
+          {
+            "media_key": "3_2126241362278600704"
+          },
+          {
+            "media_key": "3_2126241381752705024"
+          },
+          {
+            "media_key": "3_2126241444512092161"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 610,
+          "impression_count": 563675,
+          "like_count": 2476,
+          "quote_count": 33,
+          "reply_count": 85,
+          "retweet_count": 134
+        },
+        "reply_settings": "everyone",
+        "text": "老黄，真正的黄种人之光。😭😭😭 https://t.co/R4I9f0H7ZY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2126441861476999421",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 370,
+          "like_count": 80715,
+          "listed_count": 7,
+          "media_count": 53,
+          "tweet_count": 2530
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-23T18:04:26.000Z",
+        "description": "この世の因果を・・・断ち切る！\nSubstack认真写点自己的事情：《Tomori的挣扎人生》\n部分内容X订阅同步更新 ↓\nhttps://t.co/b24Li3Rlt4\ntg:https://t.co/tcP7HcMg7G\ndc:https://t.co/kl3GSlXvsC",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tomorilife.substack.com",
+                "end": 85,
+                "expanded_url": "http://tomorilife.substack.com",
+                "start": 62,
+                "url": "https://t.co/b24Li3Rlt4"
+              },
+              {
+                "display_url": "t.me/+qvFgwaDEeg8wZ…",
+                "end": 112,
+                "expanded_url": "https://t.me/+qvFgwaDEeg8wZDBl",
+                "start": 89,
+                "url": "https://t.co/tcP7HcMg7G"
+              },
+              {
+                "display_url": "discord.gg/29bVRCcnf",
+                "end": 139,
+                "expanded_url": "https://discord.gg/29bVRCcnf",
+                "start": 116,
+                "url": "https://t.co/kl3GSlXvsC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+wVgo88kx8FphN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+wVgo88kx8FphNjdl",
+                "start": 0,
+                "url": "https://t.co/K8jioEliU0"
+              }
+            ]
+          }
+        },
+        "id": "1528798633168347137",
+        "is_identity_verified": false,
+        "location": "神奈川県",
+        "most_recent_tweet_id": "2126295016498987302",
+        "name": "なおNaO",
+        "pinned_tweet_id": "2117878863061799242",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1528798633168347137/1653500269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104535118375526400/YfPEgqxq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27070,
+          "following_count": 6713,
+          "like_count": 14594,
+          "listed_count": 76,
+          "media_count": 4877,
+          "tweet_count": 14506
+        },
+        "url": "https://t.co/K8jioEliU0",
+        "username": "TomoriNao2022",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2126241568931856556",
+    "created_at": "2026-11-28T06:01:16.000Z",
+    "display_text_range": [
+      29,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T07:01:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126557014457537020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2079431396213624832",
+          "start": 0,
+          "username": "Dabanshee001"
+        },
+        {
+          "end": 28,
+          "id": "1528798633168347137",
+          "start": 14,
+          "username": "TomoriNao2022"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126557014457537020",
+    "in_reply_to_user_id": "2079431396213624832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126487674295042296",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dabanshee001 @TomoriNao2022 一定程度上，参与和使用这种有等级色彩的分类叙事就是支持它。\n  所以我从文化上拒绝它。不过我理解您说的，只是又一次为美国人而感慨而已"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2126241568931856556",
+        "created_at": "2026-11-28T06:01:16.000Z",
+        "display_text_range": [
+          29,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:01:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126557014457537020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2079431396213624832",
+              "start": 0,
+              "username": "Dabanshee001"
+            },
+            {
+              "end": 28,
+              "id": "1528798633168347137",
+              "start": 14,
+              "username": "TomoriNao2022"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126557014457537020",
+        "in_reply_to_user_id": "2079431396213624832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126487674295042296",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dabanshee001 @TomoriNao2022 一定程度上，参与和使用这种有等级色彩的分类叙事就是支持它。\n  所以我从文化上拒绝它。不过我理解您说的，只是又一次为美国人而感慨而已"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079431396213624832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1324117227465891840",
+              "name": "Japanese imperial family"
+            }
+          }
+        ],
+        "conversation_id": "2126241568931856556",
+        "created_at": "2026-11-28T01:25:44.000Z",
+        "display_text_range": [
+          32,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T02:25:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126487674295042296"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1498354035854053377",
+              "start": 0,
+              "username": "lijunyi87429205"
+            },
+            {
+              "end": 31,
+              "id": "1528798633168347137",
+              "start": 17,
+              "username": "TomoriNao2022"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126487674295042296",
+        "in_reply_to_user_id": "1498354035854053377",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126441861476999421",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lijunyi87429205 @TomoriNao2022 我当然不讨厌beta——事实上，我本人也厌恶所谓“有毒的男子气概”，但正面描写beta拥有的特质，和嘲弄他们，是两回事。今敏的《东京教父》展示了一个拥有鲜明男性特征的变装皇后“小花”，但他的笔触是温柔的，而不是嘲弄。美国的这些节目呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2126557014457537020",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 370,
+          "like_count": 80719,
+          "listed_count": 7,
+          "media_count": 53,
+          "tweet_count": 2535
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T05:01:45.000Z",
+        "description": "",
+        "id": "2079431396213624832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126489736256819296",
+        "name": "Dabanshee",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 64,
+          "like_count": 1002,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 30
+        },
+        "url": "",
+        "username": "Dabanshee001",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-23T18:04:26.000Z",
+        "description": "この世の因果を・・・断ち切る！\nSubstack认真写点自己的事情：《Tomori的挣扎人生》\n部分内容X订阅同步更新 ↓\nhttps://t.co/b24Li3Rlt4\ntg:https://t.co/tcP7HcMg7G\ndc:https://t.co/kl3GSlXvsC",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tomorilife.substack.com",
+                "end": 85,
+                "expanded_url": "http://tomorilife.substack.com",
+                "start": 62,
+                "url": "https://t.co/b24Li3Rlt4"
+              },
+              {
+                "display_url": "t.me/+qvFgwaDEeg8wZ…",
+                "end": 112,
+                "expanded_url": "https://t.me/+qvFgwaDEeg8wZDBl",
+                "start": 89,
+                "url": "https://t.co/tcP7HcMg7G"
+              },
+              {
+                "display_url": "discord.gg/29bVRCcnf",
+                "end": 139,
+                "expanded_url": "https://discord.gg/29bVRCcnf",
+                "start": 116,
+                "url": "https://t.co/kl3GSlXvsC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+wVgo88kx8FphN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+wVgo88kx8FphNjdl",
+                "start": 0,
+                "url": "https://t.co/K8jioEliU0"
+              }
+            ]
+          }
+        },
+        "id": "1528798633168347137",
+        "is_identity_verified": false,
+        "location": "神奈川県",
+        "most_recent_tweet_id": "2126556784408309986",
+        "name": "なおNaO",
+        "pinned_tweet_id": "2117878863061799242",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1528798633168347137/1653500269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104535118375526400/YfPEgqxq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27075,
+          "following_count": 6715,
+          "like_count": 14596,
+          "listed_count": 76,
+          "media_count": 4879,
+          "tweet_count": 14509
+        },
+        "url": "https://t.co/K8jioEliU0",
+        "username": "TomoriNao2022",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

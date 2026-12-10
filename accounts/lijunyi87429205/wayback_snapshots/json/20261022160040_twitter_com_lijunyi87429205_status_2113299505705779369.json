@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113299372855439360",
+        "13_2113299439637155840",
+        "13_2113299439637151744",
+        "13_2113299439628808192"
+      ]
+    },
+    "author_id": "1498354035854053377",
+    "conversation_id": "2113299505705779369",
+    "created_at": "2026-10-22T16:00:40.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:00:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113299505705779369"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/wTxXcl0Sz8",
+          "end": 89,
+          "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+          "media_key": "3_2113299372855439360",
+          "start": 66,
+          "url": "https://t.co/wTxXcl0Sz8"
+        },
+        {
+          "display_url": "pic.x.com/wTxXcl0Sz8",
+          "end": 89,
+          "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+          "media_key": "13_2113299439637155840",
+          "start": 66,
+          "url": "https://t.co/wTxXcl0Sz8"
+        },
+        {
+          "display_url": "pic.x.com/wTxXcl0Sz8",
+          "end": 89,
+          "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+          "media_key": "13_2113299439637151744",
+          "start": 66,
+          "url": "https://t.co/wTxXcl0Sz8"
+        },
+        {
+          "display_url": "pic.x.com/wTxXcl0Sz8",
+          "end": 89,
+          "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+          "media_key": "13_2113299439628808192",
+          "start": 66,
+          "url": "https://t.co/wTxXcl0Sz8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113299505705779369",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113299372855439360"
+      },
+      {
+        "media_key": "13_2113299439637155840"
+      },
+      {
+        "media_key": "13_2113299439637151744"
+      },
+      {
+        "media_key": "13_2113299439628808192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "感染力超强！连老中观众后面都开始互动了！\n  Jasmine姐姐的声音力量感超群！\n\n  和安检大叔合拍了高台通行戳。（矮人税呢） https://t.co/wTxXcl0Sz8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113299372855439360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPylTcasAAR5kF.jpg",
+        "width": 1536
+      },
+      {
+        "duration_ms": 8828,
+        "height": 1080,
+        "media_key": "13_2113299439637155840",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113299439637155840/img/7Oj5OSeLivfHGqWn.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637155840/vid/avc1/640x360/h7a3vttLIn5fbRtZ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637155840/vid/avc1/1920x1080/m0cwNbPy26tU_OGi.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637155840/vid/avc1/480x270/lDIjgQMND0PEI8vI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113299439637155840/pl/IUrlkOP7qD_r3HwP.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637155840/vid/avc1/1280x720/_hRM-rZAQ03CIr8e.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 22898,
+        "height": 1080,
+        "media_key": "13_2113299439637151744",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113299439637151744/img/UiEWUwGkWWzBB371.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637151744/vid/avc1/640x360/-oUJ_B5c6azkdqhR.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637151744/vid/avc1/480x270/ASAC_UCIDb7X0k34.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637151744/vid/avc1/1920x1080/AXMGQlBfRJwR6lFf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113299439637151744/pl/xhJj3z86zadv2nVq.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439637151744/vid/avc1/1280x720/Y7z6ArtYDzK44zUi.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 39288,
+        "height": 1080,
+        "media_key": "13_2113299439628808192",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113299439628808192/img/9WOOXKRhEoKv46mj.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439628808192/vid/avc1/1920x1080/PAsGREDXvwvQXlM4.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439628808192/vid/avc1/480x270/ESE5H2f5P3cmLaxS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439628808192/vid/avc1/640x360/lDYTDpSShsRHZpvO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113299439628808192/pl/LGr070jWNu-5vqkh.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113299439628808192/vid/avc1/1280x720/Lqb6-0U8Vx-6aDqD.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113299372855439360",
+            "13_2113299439637155840",
+            "13_2113299439637151744",
+            "13_2113299439628808192"
+          ]
+        },
+        "author_id": "1498354035854053377",
+        "conversation_id": "2113299505705779369",
+        "created_at": "2026-10-22T16:00:40.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:00:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113299505705779369"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wTxXcl0Sz8",
+              "end": 89,
+              "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+              "media_key": "3_2113299372855439360",
+              "start": 66,
+              "url": "https://t.co/wTxXcl0Sz8"
+            },
+            {
+              "display_url": "pic.x.com/wTxXcl0Sz8",
+              "end": 89,
+              "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+              "media_key": "13_2113299439637155840",
+              "start": 66,
+              "url": "https://t.co/wTxXcl0Sz8"
+            },
+            {
+              "display_url": "pic.x.com/wTxXcl0Sz8",
+              "end": 89,
+              "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+              "media_key": "13_2113299439637151744",
+              "start": 66,
+              "url": "https://t.co/wTxXcl0Sz8"
+            },
+            {
+              "display_url": "pic.x.com/wTxXcl0Sz8",
+              "end": 89,
+              "expanded_url": "https://x.com/lijunyi87429205/status/2113299505705779369/video/1",
+              "media_key": "13_2113299439628808192",
+              "start": 66,
+              "url": "https://t.co/wTxXcl0Sz8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113299505705779369",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113299372855439360"
+          },
+          {
+            "media_key": "13_2113299439637155840"
+          },
+          {
+            "media_key": "13_2113299439637151744"
+          },
+          {
+            "media_key": "13_2113299439628808192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感染力超强！连老中观众后面都开始互动了！\n  Jasmine姐姐的声音力量感超群！\n\n  和安检大叔合拍了高台通行戳。（矮人税呢） https://t.co/wTxXcl0Sz8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2113299505705779369",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 220,
+          "following_count": 383,
+          "like_count": 78984,
+          "listed_count": 7,
+          "media_count": 51,
+          "tweet_count": 2467
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

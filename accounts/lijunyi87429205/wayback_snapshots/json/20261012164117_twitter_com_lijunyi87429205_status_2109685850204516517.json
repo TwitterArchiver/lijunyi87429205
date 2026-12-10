@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2109267443525009415",
+    "created_at": "2026-10-12T16:41:17.000Z",
+    "display_text_range": [
+      34,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T17:41:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109685850204516517"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1619698674917068801",
+          "start": 0,
+          "username": "InfiniteTritium"
+        },
+        {
+          "end": 33,
+          "id": "1830182728043806724",
+          "start": 17,
+          "username": "weng04072463766"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109685850204516517",
+    "in_reply_to_user_id": "1619698674917068801",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109605023542075564",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@InfiniteTritium @weng04072463766 对于野心家或者独裁者来说……是的，但理想的军队应当是一支有良知的武装公民，由受认可的政府指挥"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2109267443525009415",
+        "created_at": "2026-10-12T16:41:17.000Z",
+        "display_text_range": [
+          34,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T17:41:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109685850204516517"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1619698674917068801",
+              "start": 0,
+              "username": "InfiniteTritium"
+            },
+            {
+              "end": 33,
+              "id": "1830182728043806724",
+              "start": 17,
+              "username": "weng04072463766"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109685850204516517",
+        "in_reply_to_user_id": "1619698674917068801",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109605023542075564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@InfiniteTritium @weng04072463766 对于野心家或者独裁者来说……是的，但理想的军队应当是一支有良知的武装公民，由受认可的政府指挥"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1619698674917068801",
+        "conversation_id": "2109267443525009415",
+        "created_at": "2026-10-12T11:20:06.000Z",
+        "display_text_range": [
+          17,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:20:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109605023542075564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1830182728043806724",
+              "start": 0,
+              "username": "weng04072463766"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109605023542075564",
+        "in_reply_to_user_id": "1830182728043806724",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 332,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109267443525009415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@weng04072463766 军队只需要服从军令 不需要也不可以想别的 这是各个国家的共识"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2109685850204516517",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 222,
+          "following_count": 386,
+          "like_count": 78557,
+          "listed_count": 7,
+          "media_count": 49,
+          "tweet_count": 2462
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-29T14:08:10.000Z",
+        "description": "UnrealEngine构建（外包、代做 私信｜继续向下扎根，祈祷着春天与阳光｜身外的世界总是模糊的…\n你可以叫我氚\n匿↘️）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/infinite%20tri…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/infinite%20tritium",
+                "start": 0,
+                "url": "https://t.co/rFRsz40YGj"
+              }
+            ]
+          }
+        },
+        "id": "1619698674917068801",
+        "is_identity_verified": false,
+        "location": "NewMap",
+        "most_recent_tweet_id": "2109669258720641265",
+        "name": "Triton H.",
+        "pinned_tweet_id": "2107691135049281984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1619698674917068801/1763338291",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1916186524884078594/dGmyKGAr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 291,
+          "like_count": 1149,
+          "listed_count": 0,
+          "media_count": 248,
+          "tweet_count": 1648
+        },
+        "url": "https://t.co/rFRsz40YGj",
+        "username": "InfiniteTritium",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-01T09:56:10.000Z",
+        "description": "用简洁的文字，看懂世界发生的事。专注中文热点资讯与社会观察。",
+        "id": "1830182728043806724",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109621225551171989",
+        "name": "芷桐｜ 观天下",
+        "pinned_tweet_id": "2098180142736736382",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1830182728043806724/1789464876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099796494194970624/xedUYREX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2209,
+          "following_count": 2593,
+          "like_count": 8669,
+          "listed_count": 3,
+          "media_count": 963,
+          "tweet_count": 3125
+        },
+        "url": "",
+        "username": "weng04072463766",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

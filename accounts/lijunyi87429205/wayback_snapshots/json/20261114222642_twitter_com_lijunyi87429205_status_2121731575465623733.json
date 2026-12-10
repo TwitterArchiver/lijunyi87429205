@@ -1,0 +1,111 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2121731575465623733",
+    "created_at": "2026-11-14T22:26:42.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T23:26:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121731575465623733"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121731575465623733",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "啊短短宽宽的小脚。在很多运动鞋中都十分的痛苦。“穿上四十一码的鞋吧，这样你就会感觉好些了。”那帮蠢蛋们这样说着，就是为了推销他们手里那双断码的四十一码鞋子。\n  但是我明知那玩意在我的脚上，让我滑稽得像一个小丑，“巴搭巴搭”我得这样走着。我的食指离鞋面差着一个凡尔赛镜厅。而我的脚后跟那边的空隙可以插进去一个凯旋门，真是荒谬。如果他再继续想要推销这种类似的东西，我会把他放到巴士地狱最高的墙上从上面扔下来。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "啊短短宽宽的小脚。在很多运动鞋中都十分的痛苦。“穿上四十一码的鞋吧，这样你就会感觉好些了。”那帮蠢蛋们这样说着，就是为了推销他们手里那双断码的四十一码鞋子。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2121731575465623733",
+        "created_at": "2026-11-14T22:26:42.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T23:26:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121731575465623733"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121731575465623733",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "啊短短宽宽的小脚。在很多运动鞋中都十分的痛苦。“穿上四十一码的鞋吧，这样你就会感觉好些了。”那帮蠢蛋们这样说着，就是为了推销他们手里那双断码的四十一码鞋子。\n  但是我明知那玩意在我的脚上，让我滑稽得像一个小丑，“巴搭巴搭”我得这样走着。我的食指离鞋面差着一个凡尔赛镜厅。而我的脚后跟那边的空隙可以插进去一个凯旋门，真是荒谬。如果他再继续想要推销这种类似的东西，我会把他放到巴士地狱最高的墙上从上面扔下来。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊短短宽宽的小脚。在很多运动鞋中都十分的痛苦。“穿上四十一码的鞋吧，这样你就会感觉好些了。”那帮蠢蛋们这样说着，就是为了推销他们手里那双断码的四十一码鞋子。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2121731575465623733",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 373,
+          "like_count": 80188,
+          "listed_count": 7,
+          "media_count": 50,
+          "tweet_count": 2495
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

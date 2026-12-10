@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1498354035854053377",
+    "conversation_id": "2120568131957432548",
+    "created_at": "2026-11-12T08:18:51.000Z",
+    "display_text_range": [
+      10,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T09:18:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120793434839814213"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1377609668051222533",
+          "start": 0,
+          "username": "LViehler"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120793434839814213",
+    "in_reply_to_user_id": "1377609668051222533",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120568131957432548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LViehler 这是不是代表以前的教皇都没资格上天堂？🤔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1498354035854053377",
+        "conversation_id": "2120568131957432548",
+        "created_at": "2026-11-12T08:18:51.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:18:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120793434839814213"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1377609668051222533",
+              "start": 0,
+              "username": "LViehler"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120793434839814213",
+        "in_reply_to_user_id": "1377609668051222533",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120568131957432548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LViehler 这是不是代表以前的教皇都没资格上天堂？🤔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1377609668051222533",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Greta Thunberg",
+              "id": "1118130254759915520",
+              "name": "Greta Thunberg"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Greta Thunberg",
+              "id": "1118130254759915520",
+              "name": "Greta Thunberg"
+            }
+          }
+        ],
+        "conversation_id": "2120568131957432548",
+        "created_at": "2026-11-11T17:23:35.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:23:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120568131957432548"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120568131957432548",
+        "lang": "de",
+        "note_tweet": {
+          "entities": {},
+          "text": "Das Greta Thunberg Video erinnert mich an diesen alten Witz:\n\nDer Papst stirbt und kommt an die Himmelstür.\nPetrus begrüßt ihn und fragt nach seinem Namen.\n\"Ich bin der Papst.\"\n\"Papst, Papst?\", murmelt Petrus. \"Tut mir leid, ich habe niemanden mit diesem Namen in meinem Buch.\"\n\"Aber ich bin der Stellvertreter Gottes auf Erden!\"\n\"Gott hat einen Stellvertreter auf Erden?\", sagt Petrus verblüfft. \"Komisch, davon hat er mir gar nichts gesagt.\"\nDer Papst läuft rot an: \"Ich bin das Oberhaupt der Katholischen Kirche!\"\n\"Katholische Kirche? Nie gehört!\", sagt Petrus. \"Aber warte mal einen Moment, ich frag den Chef.\"\nEr geht nach hinten in den Himmel und sagt zu Gott: \"Du, da ist einer, der sagt, er sei dein Stellvertreter auf Erden. Er heißt Papst. Sagt dir das was?\"\n\"Nein\", sagt Gott. \"Kenn ich nicht. Weiß ich nichts davon. Aber warte mal, ich frag Jesus.\"\nJesus wird gerufen und kommt angerannt. \"Ja Vater, was gibt's?\"\nGott und Petrus erklären ihm die Situation.\n\"Moment\", sagt Jesus. \"Ich schaue mir den mal an. Bin gleich zurück.\"\nZehn Minuten später ist er wieder da, tränenlachend.\n\"Ich fass es nicht\", japst Jesus. \"Erinnert ihr euch an den kleinen Angelverein, den ich vor zweitausend Jahren gegründet habe? Den gibt es immer noch!\""
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1397,
+          "impression_count": 865050,
+          "like_count": 8905,
+          "quote_count": 57,
+          "reply_count": 112,
+          "retweet_count": 1134
+        },
+        "reply_settings": "everyone",
+        "text": "Das Greta Thunberg Video erinnert mich an diesen alten Witz:\n\nDer Papst stirbt und kommt an die Himmelstür.\nPetrus begrüßt ihn und fragt nach seinem Namen.\n\"Ich bin der Papst.\"\n\"Papst, Papst?\", murmelt Petrus. \"Tut mir leid, ich habe niemanden mit diesem Namen in meinem Buch.\""
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-28T17:47:35.000Z",
+        "description": "non-binary/生理男性/非专业作者\n创作：诗 悲喜剧 短篇小说 / \n可以对我用您觉得任何合适的指代，但如果把我当作朋友，请用“意”这个名字吧",
+        "id": "1498354035854053377",
+        "is_identity_verified": false,
+        "location": "Elysium",
+        "most_recent_tweet_id": "2120793434839814213",
+        "name": "意之意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1498354035854053377/1753640222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583077390455971840/VFX6dQZe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 374,
+          "like_count": 80044,
+          "listed_count": 7,
+          "media_count": 50,
+          "tweet_count": 2488
+        },
+        "url": "",
+        "username": "lijunyi87429205",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-01T13:12:04.000Z",
+        "description": "Tierarzt und Experte. Bekannt aus Nature: a weekly journal of science. Fragen Sie mich nach Corona. Satire. PARODY ACCOUNT. doc/ter.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@lviehler",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@lviehler",
+                "start": 0,
+                "url": "https://t.co/ObVmDltvgv"
+              }
+            ]
+          }
+        },
+        "id": "1377609668051222533",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120767595120881883",
+        "name": "Dr. Lockdown Viehler 💉x▇ 📯📯🎖️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1377609668051222533/1697984836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1745106459107409920/XNy4ust3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54881,
+          "following_count": 437,
+          "like_count": 22628,
+          "listed_count": 153,
+          "media_count": 10546,
+          "tweet_count": 49013
+        },
+        "url": "https://t.co/ObVmDltvgv",
+        "username": "LViehler",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
